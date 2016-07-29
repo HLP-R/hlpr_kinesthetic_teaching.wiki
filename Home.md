@@ -1,10 +1,22 @@
 Welcome to the hlpr_kinesthetic_teaching wiki!
+# Requirements
 
-eef_publisher.py:
-This code continually publishes the end effector pose (the '/base_link' to '/right_ee_link' transform) to the topic /eef_pose; this topic along with \joint_states is what the record demo action will bag.
+Ubuntu 14.04 Trusty
 
-record_keyframe_demo_action_server.py:
-This is an action server that will record a single demo each time it is initiated (can be a keyrame or a trajectory demo).  Once the action is started, the action listens for messages on \record_demo_frame topic, messages have the following meaning: 
+# Dependencies
+
+## ROS
+## HLPR_Manipulation 
+
+# Data topic utilities 
+
+**eef_publisher.py**
+This code continually publishes the end effector pose (the '/base_link' to '/right_ee_link' transform) to the topic /eef_pose; this topic along with /joint_states is what the record demo action will bag.
+
+# Recording Demonstrations
+
+**record_keyframe_demo_action_server.py**:
+This is an action server that will record a single demo each time it is initiated (can be a keyframe or a trajectory demo).  Once the action is started, the action listens for messages on the /record_demo_frame topic, messages have the following meaning: 
   msg = 0: start a trajectory demonstration ("like this")
   msg = 1: start a keyframe demonstration ("start here")
   msg = 2: record intermediate keyframe ("go here")
