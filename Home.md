@@ -5,8 +5,8 @@ Ubuntu 14.04 Trusty
 
 # Dependencies
 
-## ROS
-## HLPR_Manipulation 
+* ROS
+* HLPR_Manipulation 
 
 # Data topic utilities 
 
