@@ -21,10 +21,11 @@ This is an action server that will record a single demo each time it is initiate
 
 This action server subscribes to three topics: 
 + /record_demo_frame: the messages on this topic tell the action server when to record data, messages have the following meaning: 
-++ msg = 0: start a trajectory demonstration ("like this")
-++ msg = 1: start a keyframe demonstration ("start here")
-++ msg = 2: record intermediate keyframe ("go here")
-++ msg = 3" last keyframe, or end of trajectory demo ("end here")
+
++ + msg = 0: start a trajectory demonstration ("like this")
++ + msg = 1: start a keyframe demonstration ("start here")
++ + msg = 2: record intermediate keyframe ("go here")
++ + msg = 3" last keyframe, or end of trajectory demo ("end here")
 + /joint_states: each keyframe written to the bag file includes a JointState msg
 + /eef_pose: each keyframe written to the bag file include a Pose msg 
 
