@@ -1,3 +1,5 @@
+See the [hlpr_documentation repository](https://github.com/HLP-R/hlpr_documentation) for information on [getting started with the Kinesthetic Learning GUI](https://github.com/HLP-R/hlpr_documentation/wiki/Kinesthetic-Teaching-GUI)
+
 # Requirements
 
 Ubuntu 14.04 Trusty
